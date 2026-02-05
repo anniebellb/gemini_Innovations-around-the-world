@@ -1,0 +1,7 @@
+{
+  "name": "Tech Innovations Through History_akb",
+  "description": "Discover major technological breakthroughs across countries and centuries, designed for inquisitive young minds.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
